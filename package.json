@@ -1,0 +1,30 @@
+{
+  "name": "support-triage-teammate",
+  "private": true,
+  "type": "module",
+  "description": "Scoped enterprise Support Triage AI Teammate built with @grok/agent-sdk, Slack Socket Mode, KV deduplication, and Cursor Cloud Agent PR handoff.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "validate": "agent-sdk validate --dir .",
+    "test": "tsx --test src/triage-policy.test.ts",
+    "dev": "bash -lc 'set -a; [ -f .env.local ] && source .env.local; set +a; exec agent-sdk dev --state-root ./.demo-state --port 3000'",
+    "eval": "agent-sdk eval --dir . --tag smoke",
+    "demo:storm": "tsx scripts/ticket-storm.ts",
+    "demo:seed": "tsx scripts/seed-workspace.ts",
+    "demo:reset": "tsx scripts/demo-reset.ts",
+    "slides": "tsx scripts/serve-slides.ts",
+    "slack:doctor": "agent-sdk slack doctor --prefix NORTHSTAR"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.8.0",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "tsx": "^4.23.15",
+    "typescript": "6.0.3"
+  }
+}
