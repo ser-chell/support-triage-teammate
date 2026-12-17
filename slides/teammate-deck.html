@@ -295,31 +295,39 @@
         <div style="margin: auto 0;">
           <div class="kicker">03 &middot; Architecture &rarr; Live Demo</div>
           <h2>Slack ticket storm to verified PR &mdash; with a human gate.</h2>
-          <div class="flow-row" style="margin-top: 48px;">
-            <div class="flow-step" style="padding: 32px 22px;">
+          <div class="flow-row" style="margin-top: 38px;">
+            <div class="flow-step" style="padding: 26px 20px;">
               <div class="card-num">01 &middot; Intake</div>
-              <h4 style="margin: 0; font-size: 22px;">Zendesk &rarr; Slack</h4>
+              <h4 style="margin: 0 0 10px; font-size: 21px;">Zendesk &rarr; Slack</h4>
+              <p>Ticket wave in <code>#support-triage</code></p>
             </div>
             <div class="arrow">&rarr;</div>
-            <div class="flow-step accent" style="padding: 32px 22px;">
+            <div class="flow-step accent" style="padding: 26px 20px;">
               <div class="card-num">02 &middot; Agent SDK</div>
-              <h4 style="margin: 0; font-size: 22px;">@Support Triage</h4>
+              <h4 style="margin: 0 0 10px; font-size: 21px;">@Support Triage</h4>
+              <p>Read-only repo &amp; DB + KV dedupe</p>
             </div>
             <div class="arrow">&rarr;</div>
-            <div class="flow-step" style="padding: 32px 22px;">
+            <div class="flow-step" style="padding: 26px 20px;">
               <div class="card-num amber">03 &middot; Human Gate</div>
-              <h4 style="margin: 0; font-size: 22px;">#eng-escalations</h4>
+              <h4 style="margin: 0 0 10px; font-size: 21px;">#eng-escalations</h4>
+              <p>Single alert; human approves</p>
             </div>
             <div class="arrow">&rarr;</div>
-            <div class="flow-step accent" style="padding: 32px 22px;">
+            <div class="flow-step accent" style="padding: 26px 20px;">
               <div class="card-num">04 &middot; Cloud Agent</div>
-              <h4 style="margin: 0; font-size: 22px;">Async Fix + Proof</h4>
+              <h4 style="margin: 0 0 10px; font-size: 21px;">Async Fix + Proof</h4>
+              <p>Cloud VM PR + test artifact</p>
             </div>
             <div class="arrow">&rarr;</div>
-            <div class="flow-step green" style="padding: 32px 22px;">
+            <div class="flow-step green" style="padding: 26px 20px;">
               <div class="card-num green">05 &middot; Ship</div>
-              <h4 style="margin: 0; font-size: 22px;">Bugbot &rarr; Merge</h4>
+              <h4 style="margin: 0 0 10px; font-size: 21px;">Bugbot &rarr; Merge</h4>
+              <p>Auto review + human merge</p>
             </div>
+          </div>
+          <div class="callout">
+            <strong>Security Split:</strong> Zero shell or write access in Slack &mdash; only explicit human approval launches a Cloud Agent pinned to one repo.
           </div>
         </div>
         <div class="footer">
