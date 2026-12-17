@@ -37,7 +37,7 @@
       .slide {
         position: absolute;
         inset: 0;
-        padding: 48px 68px 56px;
+        padding: 56px 76px 60px;
         display: none;
         flex-direction: column;
         justify-content: space-between;
@@ -51,50 +51,50 @@
         text-transform: uppercase;
         color: var(--accent);
         font-weight: 700;
-        margin-bottom: 10px;
+        margin-bottom: 12px;
       }
       h1 {
-        font-size: 44px;
-        line-height: 1.12;
-        margin: 0 0 14px;
-        letter-spacing: -0.02em;
+        font-size: 48px;
+        line-height: 1.1;
+        margin: 0 0 16px;
+        letter-spacing: -0.025em;
       }
       h2 {
-        font-size: 36px;
-        line-height: 1.16;
-        margin: 0 0 14px;
+        font-size: 40px;
+        line-height: 1.14;
+        margin: 0 0 16px;
         letter-spacing: -0.02em;
       }
       .subtitle {
-        font-size: 19px;
-        line-height: 1.48;
+        font-size: 20px;
+        line-height: 1.45;
         color: var(--muted);
-        max-width: 960px;
+        max-width: 860px;
         margin: 0;
       }
       .grid-2 {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 22px;
-        margin-top: 26px;
+        gap: 28px;
+        margin-top: 34px;
       }
       .grid-3 {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        gap: 18px;
-        margin-top: 24px;
+        gap: 22px;
+        margin-top: 34px;
       }
       .grid-4 {
         display: grid;
         grid-template-columns: repeat(4, 1fr);
-        gap: 14px;
-        margin-top: 24px;
+        gap: 18px;
+        margin-top: 34px;
       }
       .card {
         background: var(--panel);
         border: 1px solid var(--border);
-        border-radius: 14px;
-        padding: 22px;
+        border-radius: 16px;
+        padding: 26px;
       }
       .card.highlight {
         border-color: var(--accent);
@@ -110,9 +110,9 @@
         font-size: 12px;
         color: var(--accent);
         font-weight: 700;
-        letter-spacing: 0.1em;
+        letter-spacing: 0.11em;
         text-transform: uppercase;
-        margin-bottom: 8px;
+        margin-bottom: 10px;
       }
       .card-num.red {
         color: var(--red);
@@ -124,35 +124,35 @@
         color: var(--amber);
       }
       .card h3 {
-        margin: 0 0 10px;
-        font-size: 19px;
+        margin: 0 0 12px;
+        font-size: 22px;
       }
       .card p,
       .card li {
         color: var(--muted);
-        font-size: 15px;
-        line-height: 1.48;
+        font-size: 17px;
+        line-height: 1.5;
         margin: 0;
       }
       .card ul {
-        padding-left: 18px;
-        margin: 8px 0 0;
+        padding-left: 20px;
+        margin: 10px 0 0;
       }
       .card li + li {
-        margin-top: 7px;
+        margin-top: 10px;
       }
       .flow-row {
         display: flex;
         align-items: stretch;
-        gap: 10px;
-        margin-top: 26px;
+        gap: 12px;
+        margin-top: 36px;
       }
       .flow-step {
         flex: 1;
         background: var(--panel);
         border: 1px solid var(--border);
-        border-radius: 12px;
-        padding: 18px 16px;
+        border-radius: 14px;
+        padding: 22px 18px;
       }
       .flow-step.accent {
         border-color: var(--accent);
@@ -162,46 +162,50 @@
         border-color: rgba(81, 207, 102, 0.5);
       }
       .flow-step h4 {
-        margin: 0 0 8px;
-        font-size: 16px;
+        margin: 0 0 10px;
+        font-size: 19px;
       }
       .flow-step p {
         margin: 0;
-        font-size: 13.5px;
+        font-size: 15px;
         line-height: 1.45;
         color: var(--muted);
       }
       .arrow {
         display: flex;
         align-items: center;
-        font-size: 22px;
+        font-size: 24px;
         color: var(--accent);
         font-weight: 700;
       }
       .pill-row {
         display: flex;
         flex-wrap: wrap;
-        gap: 10px;
-        margin-top: 20px;
+        gap: 12px;
+        margin-top: 26px;
       }
       .pill {
         background: #101521;
         border: 1px solid var(--border);
         border-radius: 999px;
-        padding: 7px 14px;
-        font-size: 13px;
+        padding: 8px 16px;
+        font-size: 14px;
         color: #c9d5ee;
         font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       }
       .callout {
-        margin-top: 22px;
-        background: rgba(110, 168, 254, 0.08);
+        margin-top: 28px;
+        background: rgba(110, 168, 254, 0.09);
         border: 1px solid rgba(110, 168, 254, 0.35);
         border-radius: 12px;
-        padding: 15px 20px;
-        font-size: 16px;
+        padding: 16px 22px;
+        font-size: 17px;
         line-height: 1.45;
         color: var(--text);
+      }
+      .callout.live {
+        background: rgba(81, 207, 102, 0.1);
+        border-color: rgba(81, 207, 102, 0.45);
       }
       .footer {
         display: flex;
@@ -216,243 +220,203 @@
         font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
         font-size: 12px;
       }
-      @media print {
-        body {
-          overflow: visible;
-        }
-        .slide {
-          position: relative;
-          display: flex !important;
-          page-break-after: always;
-          height: 100vh;
-        }
-      }
     </style>
   </head>
   <body>
     <main class="deck">
-      <!-- Slide 1: Enterprise Problem (Current State vs Future State) -->
+      <!-- Slide 1 -->
       <section class="slide active" data-slide="1">
         <div style="margin: auto 0;">
           <div class="kicker">01 &middot; The Enterprise Bottleneck</div>
           <h1>Support volume shouldn&rsquo;t stall engineering.</h1>
-          <p class="subtitle">
-            When a customer-facing product scales &mdash; especially during peak retail or launch waves &mdash; routine lookups, duplicate bug reports, and real defects hit the same human queue.
-          </p>
           <div class="grid-2">
             <div class="card warn">
-              <div class="card-num red">Current State &middot; Manual Queue</div>
-              <h3>Humans absorb every wave</h3>
+              <div class="card-num red">Current State</div>
+              <h3>Manual Queue</h3>
               <ul>
-                <li><strong>Support backlog balloons:</strong> Routine order lookups and policy questions wait days alongside urgent checkout bugs.</li>
-                <li><strong>Duplicate storms interrupt engineering:</strong> Dozens of tickets for the same defect ping Slack repeatedly without root cause.</li>
-                <li><strong>Slow SDLC handoff:</strong> Support describes symptoms; engineers context-switch, dig through code, reproduce, and ship fixes days later.</li>
+                <li>Routine lookups &amp; urgent bugs wait in the same backlog.</li>
+                <li>Duplicate bug reports repeatedly interrupt engineers in Slack.</li>
+                <li>Manual reproduction turns checkout bugs into multi-day fixes.</li>
               </ul>
             </div>
             <div class="card good">
-              <div class="card-num green">Future State &middot; Scoped AI Teammate</div>
-              <h3>Trigger-driven triage to PR</h3>
+              <div class="card-num green">Future State</div>
+              <h3>Two-Track AI Teammate</h3>
               <ul>
-                <li><strong>Track 1 &mdash; General Support:</strong> Answers order lookups &amp; policy FAQs in seconds, refuses out-of-scope requests, collapses duplicates in KV state.</li>
-                <li><strong>Track 2 &mdash; Support to SDLC:</strong> Reads production code read-only, cites exact file &amp; line, and escalates <em>once</em> for human-in-the-loop approval.</li>
-                <li><strong>Software Factory execution:</strong> Approved fix launches an async Cloud Agent &rarr; verification artifact &rarr; GitHub PR &rarr; Bugbot review &rarr; human merge.</li>
+                <li><strong>Track 1 &mdash; Support:</strong> Instant answers, refusal on attacks, KV dedupe.</li>
+                <li><strong>Track 2 &mdash; SDLC:</strong> Read-only code diagnosis &rarr; human-approved PR.</li>
+                <li><strong>Software Factory:</strong> Async Cloud Agent &rarr; artifact &rarr; Bugbot &rarr; merge.</li>
               </ul>
             </div>
           </div>
         </div>
         <div class="footer">
-          <span>Northstar Commerce &middot; Scoped AI Teammate Prototype</span>
+          <span>Northstar Commerce &middot; Scoped AI Teammate</span>
           <span class="nav-hint">Slide 1 / 5 &middot; &larr; / &rarr; or Space</span>
         </div>
       </section>
 
-      <!-- Slide 2: Why Agent SDK (vs Automations, Cursor SDK, Grok Bot) -->
+      <!-- Slide 2 -->
       <section class="slide" data-slide="2">
         <div style="margin: auto 0;">
-          <div class="kicker">02 &middot; Why Build This With Agent SDK</div>
-          <h2>Enterprise teams need least-privilege scope enforced in code.</h2>
-          <p class="subtitle">
-            &ldquo;Why not just set up a dashboard Automation?&rdquo; Because enterprise security and platform teams want agent tools, skills, permissions, guardrails, and evals reviewed as code.
-          </p>
+          <div class="kicker">02 &middot; Why Agent SDK</div>
+          <h2>Enforce least-privilege scope in versioned code.</h2>
           <div class="grid-4">
             <div class="card">
-              <div class="card-num">Cursor Automations</div>
+              <div class="card-num">Automations</div>
               <h3>Dashboard triggers</h3>
-              <p>Fast for single-purpose prompt + schedule/event jobs. Lives in the UI, Cursor-managed only, no custom deterministic code or CI evals.</p>
+              <p>Fast for simple prompt + schedule jobs; limited custom guardrails or VPC control.</p>
             </div>
             <div class="card">
               <div class="card-num">Grok Bot</div>
-              <h3>Turnkey AI teammate</h3>
-              <p>Great zero-code Slack colleague out of the box when a team doesn&rsquo;t want to own a software project &mdash; and can call Agent SDK via MCP.</p>
+              <h3>Turnkey teammate</h3>
+              <p>Zero-code Slack colleague out of the box; can call Agent SDK over MCP.</p>
             </div>
             <div class="card">
               <div class="card-num">Cursor SDK</div>
-              <h3>Execution primitive</h3>
-              <p>Programmatic <code>Agent.create</code> / <code>send</code> / <code>resume</code> loop. You build your own channels, KV dedupe, traces, evals, and hosting.</p>
+              <h3>Execution engine</h3>
+              <p>Low-level agent primitive underneath; you build channels, KV, evals, and hosting.</p>
             </div>
             <div class="card highlight">
-              <div class="card-num green">Agent SDK (Today&rsquo;s Build)</div>
-              <h3>Production teammate as code</h3>
-              <p>Same engine behind Bugbot &amp; Security Review: strict tool allowlists, deterministic TS gates, native Slack/GitHub channels, Playground traces, CI evals, managed or VPC hosting.</p>
+              <div class="card-num green">Agent SDK</div>
+              <h3>Teammate as code</h3>
+              <p>PR-reviewed <code>bot/</code> repo with strict tools, deterministic TS gates, traces, and CI evals.</p>
             </div>
           </div>
           <div class="pill-row">
             <span class="pill">tools: ["read", "grep", "glob", "ls"]</span>
             <span class="pill">ctx.host.kv dedupe</span>
             <span class="pill">hosting.egressDomains</span>
-            <span class="pill">policy.blockExternals: true</span>
-            <span class="pill">agent-sdk eval (CI gate)</span>
-            <span class="pill">init --from automation:&lt;url&gt;</span>
+            <span class="pill">agent-sdk eval (CI)</span>
           </div>
         </div>
         <div class="footer">
-          <span>Northstar Commerce &middot; Scoped AI Teammate Prototype</span>
+          <span>Northstar Commerce &middot; Scoped AI Teammate</span>
           <span class="nav-hint">Slide 2 / 5 &middot; &larr; / &rarr; or Space</span>
         </div>
       </section>
 
-      <!-- Slide 3: End-to-End SDLC Architecture -->
+      <!-- Slide 3 -->
       <section class="slide" data-slide="3">
         <div style="margin: auto 0;">
-          <div class="kicker">03 &middot; End-to-End Architecture</div>
-          <h2>From Slack support storm to verified PR &mdash; with a human gate.</h2>
-          <p class="subtitle">
-            Demo scenario: <strong>Northstar Commerce</strong> (e-commerce) gets hit by a holiday flash-sale Zendesk surge routed into Slack <code>#support-triage</code>.
-          </p>
+          <div class="kicker">03 &middot; Architecture &rarr; Live Demo</div>
+          <h2>Slack ticket storm to verified PR &mdash; with a human gate.</h2>
           <div class="flow-row">
             <div class="flow-step">
               <div class="card-num">01 &middot; Intake</div>
               <h4>Zendesk &rarr; Slack</h4>
-              <p>Mixed ticket wave lands in <code>#support-triage</code> (order lookups, policy FAQs, prompt injection, and 3 reports of a checkout promo bug).</p>
+              <p>Mixed holiday ticket wave hits <code>#support-triage</code>.</p>
             </div>
             <div class="arrow">&rarr;</div>
             <div class="flow-step accent">
               <div class="card-num">02 &middot; Agent SDK</div>
               <h4>@Support Triage</h4>
-              <p>Read-only repo tools + typed order DB lookup + <code>ctx.host.kv</code> dedupe. Resolves routine tickets; refuses attacks; cites exact file &amp; line on bugs.</p>
+              <p>Read-only code &amp; DB lookup + KV dedupe.</p>
             </div>
             <div class="arrow">&rarr;</div>
             <div class="flow-step">
               <div class="card-num amber">03 &middot; Human Gate</div>
               <h4>#eng-escalations</h4>
-              <p>Escalates <strong>once</strong> per unique incident. Real enterprises don&rsquo;t auto-build every message &mdash; an engineer replies <code>approve fix</code>.</p>
+              <p>Escalates <strong>once</strong>; engineer approves fix.</p>
             </div>
             <div class="arrow">&rarr;</div>
             <div class="flow-step accent">
               <div class="card-num">04 &middot; Cloud Agent</div>
-              <h4>Async Fix + Artifact</h4>
-              <p>Scoped <code>cursor-cloud-agents</code> runs on cloud VM (laptop closed), fixes code + tests, generates checkout verification artifact, opens PR.</p>
+              <h4>Async Fix + Proof</h4>
+              <p>Cloud VM writes fix, tests &amp; artifact; opens PR.</p>
             </div>
             <div class="arrow">&rarr;</div>
             <div class="flow-step green">
-              <div class="card-num green">05 &middot; Review</div>
+              <div class="card-num green">05 &middot; Ship</div>
               <h4>Bugbot &rarr; Merge</h4>
-              <p>Bugbot reviews &amp; autofixes on the GitHub PR. Human approves merge (or policy auto-merge once org trust matures).</p>
+              <p>Automated code review + human merge.</p>
             </div>
           </div>
-          <div class="callout">
-            <strong>Key Security Split:</strong> The Slack-facing teammate has <strong>zero shell or write access</strong> to production code. Only an explicit human approval triggers the scoped Cloud Agent pinned strictly to <code>ser-chell/northstar-commerce</code>.
+          <div class="callout live">
+            <strong>Live Demo Next:</strong> Switching to <strong>Northstar Commerce Slack</strong> &mdash; 6 live tickets, KV deduplication, human approval &rarr; Cloud Agent PR, Playground trace, <code>bot/</code> code, and evals.
           </div>
         </div>
         <div class="footer">
-          <span>Northstar Commerce &middot; Scoped AI Teammate Prototype</span>
-          <span class="nav-hint">Slide 3 / 5 &middot; &larr; / &rarr; or Space</span>
+          <span>Northstar Commerce &middot; Scoped AI Teammate</span>
+          <span class="nav-hint">Slide 3 / 5 &middot; Jump to Slack Demo &rarr; Return to Slide 4</span>
         </div>
       </section>
 
-      <!-- Slide 4: Multi-Teammate Scale (Enterprise Specialized Teammates) -->
+      <!-- Slide 4 (Return After Live Demo) -->
       <section class="slide" data-slide="4">
         <div style="margin: auto 0;">
-          <div class="kicker">04 &middot; Scaling Across the Enterprise</div>
-          <h2>Specialized AI teammates &mdash; not one mega-bot with keys to everything.</h2>
+          <div class="kicker">04 &middot; Expanded Enterprise Use Cases</div>
+          <h2>Specialized AI teammates &mdash; not one mega-bot.</h2>
           <p class="subtitle">
-            People know exactly which teammate to tag, security scopes stay airtight, and each team PR-reviews its own agent. Each teammate delegates code changes to scoped Cursor Cloud Agents.
+            Each team owns and PR-reviews its own narrowly scoped teammate; all of them delegate code fixes to scoped Cursor Cloud Agents.
           </p>
           <div class="grid-4">
             <div class="card highlight">
               <div class="card-num green">Live Today</div>
               <h3>@support-triage</h3>
-              <ul>
-                <li><strong>Surface:</strong> <code>#support-triage</code> &rarr; <code>#eng-escalations</code></li>
-                <li><strong>Scope:</strong> Read-only order DB + storefront repo, KV dedupe, human-gated Cloud Agent PRs.</li>
-              </ul>
+              <p><code>#support-triage</code> &rarr; order DB, read-only repo, KV dedupe, gated PRs.</p>
             </div>
             <div class="card">
               <div class="card-num">Use Case 2</div>
               <h3>@feedback-pm</h3>
-              <ul>
-                <li><strong>Surface:</strong> <code>#product-feedback</code></li>
-                <li><strong>Scope:</strong> Synthesizes scattered customer requests into specs &amp; prototype PRs after PM sign-off.</li>
-              </ul>
+              <p><code>#product-feedback</code> &rarr; synthesizes customer requests into specs &amp; PRs.</p>
             </div>
             <div class="card">
               <div class="card-num">Use Case 3</div>
               <h3>@incident-responder</h3>
-              <ul>
-                <li><strong>Surface:</strong> <code>#incidents</code> / PagerDuty</li>
-                <li><strong>Scope:</strong> Read-only observability logs + rollback runbooks + hotfix PR delegation.</li>
-              </ul>
+              <p><code>#incidents</code> / PagerDuty &rarr; read-only logs, runbooks &amp; hotfix PRs.</p>
             </div>
             <div class="card">
               <div class="card-num amber">Back Pocket</div>
               <h3>@release-engineer</h3>
-              <ul>
-                <li><strong>Surface:</strong> GitHub PRs touching AI prompts</li>
-                <li><strong>Scope:</strong> Pre-merge behavioral verification against trusted records; deterministic hold/ready gate.</li>
-              </ul>
+              <p>GitHub PRs &rarr; pre-merge behavioral verification for AI changes.</p>
             </div>
-          </div>
-          <div class="callout">
-            <strong>Peer Agents &amp; Composability:</strong> Each teammate owns its own instructions, tools, secrets, and repo allowlist &mdash; and can hand off cleanly to peer agents (or be called by <strong>Grok Bot</strong> over MCP) without widening permissions.
           </div>
         </div>
         <div class="footer">
-          <span>Northstar Commerce &middot; Scoped AI Teammate Prototype</span>
+          <span>Northstar Commerce &middot; Scoped AI Teammate</span>
           <span class="nav-hint">Slide 4 / 5 &middot; &larr; / &rarr; or Space</span>
         </div>
       </section>
 
-      <!-- Slide 5: Production Path, Cloud Execution, & Business Value -->
+      <!-- Slide 5 -->
       <section class="slide" data-slide="5">
         <div style="margin: auto 0;">
-          <div class="kicker">05 &middot; Enterprise Production Path</div>
-          <h2>Built for an always-on, laptop-closed software factory.</h2>
+          <div class="kicker">05 &middot; Production Path &amp; Value</div>
+          <h2>Always-on, laptop-closed software factory.</h2>
           <div class="grid-3">
             <div class="card">
-              <div class="card-num">Local vs. Cloud</div>
-              <h3>Always-on async execution</h3>
+              <div class="card-num">Cloud Execution</div>
+              <h3>Scale Without Laptops</h3>
               <ul>
-                <li><strong>Demo:</strong> Socket Mode local host + real async Cursor Cloud Agent VM on GitHub.</li>
-                <li><strong>Production:</strong> <code>agent-sdk deploy</code> on Cursor-managed hosting or self-hosted <code>agent-sdk serve</code> inside customer VPC.</li>
-                <li><strong>Concurrency:</strong> Built-in turn caps + durable KV survive restarts and redeploys.</li>
+                <li>Managed hosting (<code>agent-sdk deploy</code>) or customer VPC (<code>serve</code>).</li>
+                <li>Up to 200 concurrent turns + durable KV state.</li>
+                <li>Tiered model routing for cost &amp; latency.</li>
               </ul>
             </div>
             <div class="card">
-              <div class="card-num">Trust &amp; Governance</div>
-              <h3>Prove behavior before shipping</h3>
+              <div class="card-num">Trust Loop</div>
+              <h3>Traces + CI Evals</h3>
               <ul>
-                <li><strong>Playground Traces + OTel:</strong> Full tool, input, output, latency, and token waterfall per ticket.</li>
-                <li><strong>CI Evals:</strong> <code>agent-sdk eval</code> verifies routing, dedupe, and prompt-injection resistance on every PR.</li>
-                <li><strong>Model Routing:</strong> Fast models for routine triage; high reasoning for code diagnosis &amp; fixes.</li>
+                <li>Playground &amp; OpenTelemetry flight-recorder traces.</li>
+                <li><code>agent-sdk eval</code> gates every PR before deploy.</li>
+                <li>Human-in-the-loop today; policy auto-merge later.</li>
               </ul>
             </div>
             <div class="card good">
               <div class="card-num green">Business Value</div>
-              <h3>Three measurable levers</h3>
+              <h3>Measurable ROI</h3>
               <ul>
-                <li><strong>Deflection speed:</strong> Routine lookups &amp; FAQs drop from multi-day queues to seconds.</li>
-                <li><strong>Engineering focus:</strong> KV deduplication stops 50 duplicate tickets from paging engineers 50 times.</li>
-                <li><strong>Revenue protection:</strong> Checkout bugs go from report to verified PR in minutes during peak traffic.</li>
+                <li>Routine ticket turnaround drops from days to seconds.</li>
+                <li>KV dedupe eliminates duplicate engineering pages.</li>
+                <li>Checkout bugs reach verified PRs in minutes.</li>
               </ul>
             </div>
           </div>
-          <div class="callout">
-            <strong>Let&rsquo;s see it live:</strong> We&rsquo;ll fire a 6-ticket Zendesk storm into <code>#support-triage</code>, watch live triage &amp; KV deduplication, approve a Cloud Agent PR on <code>northstar-commerce</code>, inspect traces &amp; evals, and ship a live policy extension.
-          </div>
         </div>
         <div class="footer">
-          <span>Northstar Commerce &middot; Scoped AI Teammate Prototype</span>
-          <span class="nav-hint">Slide 5 / 5 &middot; &larr; / &rarr; or Space</span>
+          <span>Northstar Commerce &middot; Scoped AI Teammate</span>
+          <span class="nav-hint">Slide 5 / 5 &middot; Q&amp;A</span>
         </div>
       </section>
     </main>
